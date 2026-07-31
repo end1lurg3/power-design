@@ -61,7 +61,15 @@ If integration logos extracted from the site are SVGs with `fill="#FFFFFF"` (des
 
 ### Output contract
 
-Emit a **single self-contained HTML file** at the path the user specifies (or `~/Desktop/<topic>-slides.html` by default). It must:
+Emit a **single self-contained HTML file** at the path the user specifies. **Default — never the Desktop:** one folder per deck under the station's HTML-deck store, plus a `README.md` in that folder (file, format, brand, usage, link to the knowledge source in the vault):
+
+```
+~/AIStation/Code/html-praesentationen/<Deck-Name>/<slug>-slides.html
+```
+
+`<Deck-Name>` in normal casing, `<slug>` lowercase-with-hyphens; assets alongside or in `assets/`. Not `~/Desktop/`, not `AIStation/Dokumentation/` — a deck is a tool artifact and belongs under `Code/` per the station rule (CLAUDE.md, sharpening 2026-07-26). The knowledge (storyline, decisions) stays in the vault and links here by path.
+
+It must:
 
 - Be valid HTML5, no external JS dependencies (Google Fonts + simpleicons CDN images are OK)
 - Use the brand's actual colors, type, accent — pulled from `brand-style.md`
